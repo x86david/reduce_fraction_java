@@ -1,0 +1,1 @@
+rootProject.name = "reduce_fraction_java"
